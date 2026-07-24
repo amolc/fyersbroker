@@ -1,0 +1,2 @@
+{"level":"DEBUG","location":"[get_call:167] fyersModel","message":{"Status Code":200,"API":"/profile"},"timestamp":"2026-07-24 16:11:10,077+0530","service":"FyersAPIRequest"}
+{"level":"DEBUG","location":"[get_call:167] fyersModel","message":{"Status Code":200,"API":"/profile"},"timestamp":"2026-07-24 16:28:47,110+0530","service":"FyersAPIRequest"}
